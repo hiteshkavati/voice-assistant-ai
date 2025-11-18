@@ -1,0 +1,35 @@
+.waveform {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 30px;
+    height: 40px;
+    gap: 3px;
+  }
+  
+  .bar {
+    width: 5px;
+    height: 100%;
+    background: cyan;
+    border-radius: 10px;
+    animation: bounce 1s infinite ease-in-out;
+    transform-origin: bottom;
+  }
+  
+  .bar:nth-child(odd) {
+    animation-delay: 0.2s;
+  }
+  
+  .bar:nth-child(even) {
+    animation-delay: 0.4s;
+  }
+  
+  @keyframes bounce {
+    0%, 100% {
+      transform: scaleY(0.5);
+    }
+    50% {
+      transform: scaleY(1.5);
+    }
+  }
+  
